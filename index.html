@@ -72,8 +72,10 @@
 <body>
   <div class="wrap">
     <header>
-      <h1>Kebijakan Privasi — Qarib</h1>
-      <p class="muted">Terakhir diperbarui: 7 Desember 2026 · Last updated: December 7, 2026</p>
+      <h1 data-lang="id" class="visible">Kebijakan Privasi — Qarib</h1>
+      <h1 data-lang="en">Privacy Policy — Qarib</h1>
+      <p class="muted visible" data-lang="id">Terakhir diperbarui: 7 Desember 2026</p>
+      <p class="muted" data-lang="en">Last updated: December 7, 2026</p>
       <div class="lang-toggle" role="group" aria-label="Language">
         <button id="btn-id" class="active" onclick="setLang('id')">Bahasa Indonesia</button>
         <button id="btn-en" onclick="setLang('en')">English</button>
@@ -226,6 +228,9 @@
   <script>
     function setLang(lang) {
       document.documentElement.lang = lang;
+      document.title = lang === 'en'
+        ? 'Privacy Policy — Qarib'
+        : 'Kebijakan Privasi — Qarib';
       document.querySelectorAll('[data-lang]').forEach(function (el) {
         el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
       });
