@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Kebijakan Privasi — Qarib</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #5c5c5c;
+      --accent: #0f766e;
+      --accent-fg: #ffffff;
+      --border: #e2e8f0;
+      --card: #f4f8f7;
+      --maxw: 820px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1416;
+        --fg: #eaf0f0;
+        --muted: #9aa8a8;
+        --accent: #2dd4bf;
+        --accent-fg: #0f1416;
+        --border: #223035;
+        --card: #162024;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 72px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 8px; }
+    h1 { font-size: 1.7rem; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+    h3 { font-size: 1.02rem; margin: 20px 0 4px; }
+    p, li { color: var(--fg); }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    a { color: var(--accent); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    .lang-toggle {
+      display: inline-flex; gap: 0; border: 1px solid var(--border);
+      border-radius: 999px; overflow: hidden; margin-top: 14px;
+    }
+    .lang-toggle button {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 7px 18px; font-size: 0.9rem; cursor: pointer; font-weight: 600;
+    }
+    .lang-toggle button.active { background: var(--accent); color: var(--accent-fg); }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    footer { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 16px; }
+    code { background: var(--card); padding: 1px 6px; border-radius: 5px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Kebijakan Privasi — Qarib</h1>
+      <p class="muted">Terakhir diperbarui: 7 Desember 2026 · Last updated: December 7, 2026</p>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-id" class="active" onclick="setLang('id')">Bahasa Indonesia</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== BAHASA INDONESIA ===================== -->
+    <section data-lang="id" class="visible">
+      <h2>1. Pendahuluan</h2>
+      <p><strong>Qarib</strong> ("Aplikasi") adalah aplikasi galeri foto/video bersama dan pengelola file untuk keluarga, komunitas, maupun grup berbasis arsitektur <em>Bring-Your-Own-Storage (BYOS)</em> yang terhubung langsung ke Google Drive milik pengguna, dikembangkan oleh <strong>devQ</strong> ("kami"). Kebijakan Privasi ini menjelaskan informasi apa yang diproses saat Anda menggunakan Aplikasi, bagaimana informasi tersebut digunakan, serta kendali yang Anda miliki.</p>
+
+      <h2>2. Ringkasan Privasi</h2>
+      <ul>
+        <li><strong>Tanpa Server Penyimpanan Kami (Zero-Backend):</strong> Kami tidak memiliki server yang menyimpan foto, video, dokumen, metadata album, ataupun token Google Drive Anda. Seluruh data tersimpan langsung di Google Drive Anda sendiri.</li>
+        <li><strong>Izin Google Drive Minimal (<code>drive.file</code>):</strong> Qarib hanya meminta izin non-sensitif <code>https://www.googleapis.com/auth/drive.file</code>. Qarib <strong>tidak dapat</strong> membaca atau mengakses file Google Drive lain di luar folder Space yang dibuat oleh Qarib atau yang Anda bagikan/pilih secara eksplisit.</li>
+        <li><strong>Tanpa Jual Data &amp; Tanpa Pelatihan AI:</strong> Kami tidak pernah menjual, menyewakan, memprofilkan, atau menggunakan data Google Drive Anda untuk iklan maupun pelatihan model AI/ML.</li>
+        <li><strong>Iklan &amp; Qarib Pro:</strong> Versi gratis menampilkan iklan pihak ketiga (<strong>Google AdMob</strong>). Pengguna <strong>Qarib Pro</strong> bebas iklan sepenuhnya.</li>
+      </ul>
+
+      <h2>3. Informasi yang Diproses</h2>
+      <p><strong>Informasi Akun Google (Google Sign-In).</strong> Saat Anda masuk menggunakan Google, Aplikasi membaca nama tampilan, alamat email, dan foto profil Google Anda semata-mata untuk menampilkan identitas akun di dalam Aplikasi, menentukan peran anggota pada Space (<em>Owner</em>, <em>Admin</em>, <em>Read &amp; Write</em>, <em>Read Only</em>), serta berinteraksi langsung dengan Google Drive API atas nama Anda.</p>
+      <p><strong>Data Google Drive (Scope <code>drive.file</code>).</strong> Aplikasi hanya membuat, membaca, memindahkan, mengganti nama, berbagi izin, dan menghapus file/folder di dalam folder Space yang dibuat oleh Qarib (<code>/DCIM</code>, <code>/File</code>, <code>/Trash</code>) atau folder Space yang dibagikan kepada Anda. Metadata file (seperti tanggal pengambilan EXIF, resolusi, durasi video, ukuran, dan koordinat lokasi foto jika ada) dibaca langsung dari Google Drive API untuk ditampilkan pada menu Rincian File dan tidak dikirim ke server kami.</p>
+      <p><strong>Data Lokal di Perangkat.</strong> Aplikasi menyimpan preferensi lokal (bahasa, tema, jumlah kolom galeri, urutan sortir per album, status kunci aplikasi, daftar Space tersimpan, status lokal Qarib Pro), cache thumbnail, serta salinan sementara file yang Anda unduh/bagikan. Semua data lokal ini dapat dihapus kapan saja melalui Pengaturan perangkat atau dengan meng-uninstall Aplikasi.</p>
+      <p><strong>Data Teknis Pihak Ketiga.</strong> Saat terhubung ke internet, layanan Google yang terintegrasi di Aplikasi dapat memproses data teknis perangkat seperti <em>Advertising ID</em> (untuk pengguna gratis), alamat IP, merek/model perangkat, versi OS, dan versi aplikasi (lihat Bagian 6).</p>
+
+      <h2>4. Kepatuhan Google API Services User Data Policy (Limited Use)</h2>
+      <div class="card">
+        <p style="margin:0;">Penggunaan dan transfer informasi oleh Qarib yang diterima dari Google API ke aplikasi lain sepenuhnya mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, termasuk persyaratan <strong>Limited Use</strong>. Qarib hanya menggunakan data Google Drive untuk menyediakan fitur galeri bersama dan pengelolaan file yang diminta langsung oleh pengguna, dan tidak pernah menggunakannya untuk penargetan iklan maupun pelatihan model kecerdasan buatan (AI/ML).</p>
+      </div>
+
+      <h2>5. Izin Perangkat dan Penggunaannya</h2>
+      <ul>
+        <li><strong>Internet &amp; Status Jaringan (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</strong> — diperlukan untuk berkomunikasi dengan Google Drive API, Google Sign-In, Google Play Billing, Firebase, serta memuat iklan AdMob (khusus versi gratis).</li>
+        <li><strong>Kamera (<code>CAMERA</code>)</strong> — digunakan untuk memindai QR Code saat bergabung ke Space dan mengambil foto/video baru untuk diunggah ke Space.</li>
+        <li><strong>Notifikasi &amp; Layanan Latar Depan (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>)</strong> — digunakan untuk menampilkan progres unggahan file secara <em>real-time</em> dan menjaga proses unggahan tidak terputus saat Aplikasi di-minimize.</li>
+        <li><strong>Biometrik (<code>USE_BIOMETRIC</code>)</strong> — opsional untuk fitur <em>App Lock</em> (Qarib Pro). Verifikasi sidik jari, Face ID, atau PIN diproses sepenuhnya oleh sistem operasi Android/iOS; Qarib tidak pernah membaca atau menyimpan data biometrik Anda.</li>
+        <li><strong>Galeri Perangkat (<code>MediaStore</code>)</strong> — digunakan hanya saat Anda memilih foto/video untuk diunggah atau menekan tombol <em>Simpan ke Galeri</em>.</li>
+      </ul>
+
+      <h2>6. Layanan Pihak Ketiga</h2>
+      <ul>
+        <li><strong>Google Sign-In &amp; Google Drive API</strong> — autentikasi akun Google dan penyimpanan/pengelolaan file langsung di Google Drive pengguna.</li>
+        <li><strong>Google AdMob</strong> — menampilkan iklan (<em>App Open</em> dan <em>Native Medium</em>) pada versi gratis untuk mendukung pengembangan Aplikasi. Pengguna Qarib Pro tidak melihat iklan.</li>
+        <li><strong>Google Play Billing</strong> — memproses pembelian <em>Qarib Pro</em> (Tahunan / Lifetime) secara aman melalui Google Play; kami tidak menyimpan data kartu kredit atau pembayaran Anda.</li>
+        <li><strong>Firebase Analytics &amp; Firebase Remote Config</strong> — mencatat statistik penggunaan dasar anonim dan konfigurasi versi minimum aplikasi.</li>
+        <li><strong>Google Play In-App Update &amp; In-App Review</strong> — memeriksa pembaruan aplikasi dan memfasilitasi ulasan resmi Google Play.</li>
+      </ul>
+      <div class="card">
+        <p style="margin:0 0 6px;"><strong>Tautan Kebijakan Pihak Ketiga:</strong></p>
+        <ul style="margin:0;">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a></li>
+          <li><a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Cara Google menggunakan data iklan (AdMob)</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privasi &amp; Keamanan Firebase</a></li>
+        </ul>
+      </div>
+
+      <h2>7. Penghapusan Data &amp; Pencabutan Akses</h2>
+      <p>Anda memegang kendali penuh atas seluruh data Anda:</p>
+      <ul>
+        <li>Anda dapat menghapus file/folder, mengosongkan Trash Space, atau memutus (<em>Unlink</em>) Space langsung dari dalam Aplikasi maupun dari Google Drive Anda.</li>
+        <li>Anda dapat keluar (<em>Sign Out</em>) atau meng-uninstall Aplikasi untuk menghapus seluruh data dan cache lokal di perangkat.</li>
+        <li>Anda dapat mencabut izin akses Google Drive Qarib kapan saja melalui halaman <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Pengaturan Akses Pihak Ketiga Akun Google</a>.</li>
+      </ul>
+
+      <h2>8. Privasi Anak</h2>
+      <p>Aplikasi ini ditujukan untuk pengguna umum dan tidak secara sengaja mengumpulkan informasi pribadi dari anak di bawah usia 13 tahun (atau batas usia yang berlaku di yurisdiksi Anda) tanpa persetujuan orang tua/wali.</p>
+
+      <h2>9. Perubahan Kebijakan Privasi</h2>
+      <p>Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu seiring penambahan fitur atau perubahan ketentuan layanan. Tanggal pembaruan terakhir akan selalu ditampilkan di bagian atas halaman ini.</p>
+
+      <h2>10. Hubungi Kami</h2>
+      <p>Jika Anda memiliki pertanyaan terkait privasi atau keamanan data pada Qarib, silakan hubungi kami melalui email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a>.</p>
+    </section>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <section data-lang="en">
+      <h2>1. Introduction</h2>
+      <p><strong>Qarib</strong> ("the App") is a shared family, community, and group media gallery and file explorer built on a <em>Bring-Your-Own-Storage (BYOS)</em> architecture connected directly to your own Google Drive, developed by <strong>devQ</strong> ("we", "our"). This Privacy Policy explains what information is processed when you use the App, how it is used, and the controls available to you.</p>
+
+      <h2>2. Privacy Summary</h2>
+      <ul>
+        <li><strong>Zero-Backend Storage:</strong> We do not operate any backend server that stores your photos, videos, documents, album metadata, or Google Drive OAuth tokens. All files remain strictly inside your own Google Drive.</li>
+        <li><strong>Minimal Google Drive Permission (<code>drive.file</code>):</strong> Qarib only requests the non-sensitive <code>https://www.googleapis.com/auth/drive.file</code> scope. Qarib <strong>cannot</strong> access or read any other files in your Google Drive outside the Space folders created by Qarib or explicitly shared/opened with it.</li>
+        <li><strong>No Data Selling or AI Training:</strong> We never sell, rent, profile, or use your Google Drive contents for advertising or AI/ML model training.</li>
+        <li><strong>Ads &amp; Qarib Pro:</strong> The free version displays third-party ads (<strong>Google AdMob</strong>). <strong>Qarib Pro</strong> users enjoy a 100% ad-free experience.</li>
+      </ul>
+
+      <h2>3. Information We Process</h2>
+      <p><strong>Google Account Information (Google Sign-In).</strong> When you sign in with Google, the App reads your display name, email address, and profile photo solely to display your identity inside the App, determine Space member roles (<em>Owner</em>, <em>Admin</em>, <em>Read &amp; Write</em>, <em>Read Only</em>), and interact directly with the Google Drive API on your behalf.</p>
+      <p><strong>Google Drive Data (<code>drive.file</code> Scope).</strong> The App creates, reads, moves, renames, manages sharing permissions, and deletes files/folders strictly inside Qarib Space folders (<code>/DCIM</code>, <code>/File</code>, <code>/Trash</code>) that you create or join. Media metadata (such as EXIF capture date, dimensions, video duration, file size, and GPS coordinates if present) is read directly from the Google Drive API to display in the File Details sheet and is never sent to our servers.</p>
+      <p><strong>Local On-Device Data.</strong> The App stores local preferences (language, theme, gallery grid columns, per-album sort order, App Lock toggle, saved Space references, cached Pro entitlement), thumbnail cache, and temporary downloaded/shared files on your device. You can clear this data anytime via your device settings or by uninstalling the App.</p>
+      <p><strong>Third-Party Technical Data.</strong> When connected to the internet, integrated Google services may process technical device information such as Advertising ID (free version), IP address, device model, OS version, and app version (see Section 6).</p>
+
+      <h2>4. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+      <div class="card">
+        <p style="margin:0;">Qarib's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements. Qarib uses Google Drive data strictly to provide user-facing shared gallery and file organization features, and never uses it for targeted advertising or training generalized AI/ML models.</p>
+      </div>
+
+      <h2>5. Device Permissions &amp; Why We Use Them</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</strong> — required to communicate with Google Drive API, Google Sign-In, Google Play Billing, Firebase, and AdMob (free version).</li>
+        <li><strong>Camera (<code>CAMERA</code>)</strong> — used to scan QR codes when joining a Space and to capture photos/videos for uploading.</li>
+        <li><strong>Notifications &amp; Foreground Service (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>)</strong> — used to display real-time upload progress notifications and keep uploads reliable when the App is minimized.</li>
+        <li><strong>Biometrics (<code>USE_BIOMETRIC</code>)</strong> — optional for Qarib Pro <em>App Lock</em>. Fingerprint, Face ID, or PIN verification is handled entirely by Android/iOS; Qarib never accesses or stores your biometric data.</li>
+        <li><strong>Device Gallery (<code>MediaStore</code>)</strong> — used only when you pick media to upload or explicitly tap <em>Save to Gallery</em>.</li>
+      </ul>
+
+      <h2>6. Third-Party Services</h2>
+      <ul>
+        <li><strong>Google Sign-In &amp; Google Drive API</strong> — Google account authentication and direct file storage/management inside your Google Drive.</li>
+        <li><strong>Google AdMob</strong> — serves ads (<em>App Open</em> and <em>Native Medium</em>) in the free version to support ongoing development. Disabled completely for Qarib Pro users.</li>
+        <li><strong>Google Play Billing</strong> — securely handles <em>Qarib Pro</em> (Yearly / Lifetime) purchases via Google Play; we never receive or store your payment card details.</li>
+        <li><strong>Firebase Analytics &amp; Firebase Remote Config</strong> — anonymous app usage metrics and minimum supported version checks.</li>
+        <li><strong>Google Play In-App Update &amp; In-App Review</strong> — checks for app updates and facilitates official Google Play reviews.</li>
+      </ul>
+      <div class="card">
+        <p style="margin:0 0 6px;"><strong>Third-Party Policy Links:</strong></p>
+        <ul style="margin:0;">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+          <li><a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses information from AdMob</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
+        </ul>
+      </div>
+
+      <h2>7. Data Deletion &amp; Revoking Access</h2>
+      <p>You stay in full control of your data at all times:</p>
+      <ul>
+        <li>You can delete files/folders, empty your Space Trash, or unlink a Space directly inside the App or from Google Drive.</li>
+        <li>You can sign out or uninstall the App to remove all locally cached preferences and temporary files.</li>
+        <li>You can revoke Qarib's Google Drive access at any time from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Third-Party Access settings</a>.</li>
+      </ul>
+
+      <h2>8. Children's Privacy</h2>
+      <p>The App is intended for a general audience and does not knowingly collect personal information from children under 13 (or the applicable age of consent in your jurisdiction) without parental consent.</p>
+
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time as features or platform requirements evolve. The "Last updated" date at the top of this page will always reflect the latest revision.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or how Qarib handles your data, please contact us at <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <p class="muted">&copy; 2026 devQ · Qarib (<code>com.devq.qarib_family_drive</code>)</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-id').classList.toggle('active', lang === 'id');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'id') {
+        setLang(q);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('id')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
